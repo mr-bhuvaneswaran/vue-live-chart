@@ -4,6 +4,8 @@
 
 A line chart that starts with 5,000 points and gains 20 more every five seconds, to see how far Chart.js can go before it feels slow.
 
+**[Open the live site](https://mr-bhuvaneswaran.github.io/vue-live-chart/)**
+
 - `src/App.vue` makes the points and adds the new ones.
 - `src/components/LineChart.js` wraps Chart.js and updates the chart instead of drawing it again from nothing.
 - You can zoom along the time axis.
